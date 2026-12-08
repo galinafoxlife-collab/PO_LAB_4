@@ -1,0 +1,29 @@
+VAR_CONFIG
+	::SDCAxisCtr:pwm_period AT %QW."X20MM4456".PeriodDurationPWM;
+	::SDCAxisCtr:coil_pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM04;
+	::SDCAxisCtr:coil_powered AT %IX."X20DI9371".DigitalInput01;
+	::SDCAxisCtr:axis_X.reset_error AT %QX."X20MM4456".ClearError02; (*Clear error motor bridge 01, clear endswitch*)
+	::SDCAxisCtr:axis_X.reset_counter AT %QX."X20MM4456".ResetCounter02; (*Reset counter01 (1=reset active, 0=reset not active)*)
+	::SDCAxisCtr:axis_X.endswitch_a_reached AT %IX."X20MM4456".StatusInput07; (*Logical condition input 03=Motor 01:R*)
+	::SDCAxisCtr:axis_X.endswitch_b_reached AT %IX."X20MM4456".StatusInput08; (*Logical condition input 04=Motor 01:Reference enable/trigger/endswitch*)
+	::SDCAxisCtr:axis_X.counter AT %IW."X20MM4456".Counter02; (*Count 01*)
+	::SDCAxisCtr:axis_X.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM02;
+	::SDCAxisCtr:pos_hand_btn AT %IX."X20DI9371".DigitalInput02;
+	::SDCAxisCtr:neg_hand_btn AT %IX."X20DI9371".DigitalInput03;
+	::SDCAxisCtr:axisSM.change_btn AT %IX."X20DI9371".DigitalInput04;
+	::SDCAxisCtr:ledSM.led0 AT %QX."X20DO9322".DigitalOutput02;
+	::SDCAxisCtr:ledSM.led1 AT %QX."X20DO9322".DigitalOutput03;
+	::SDCAxisCtr:ledSM.led2 AT %QX."X20DO9322".DigitalOutput04;
+	::SDCAxisCtr:axis_Z.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM03;
+	::SDCAxisCtr:axis_Z.reset_error AT %QX."X20MM4456".ClearError03;
+	::SDCAxisCtr:axis_Z.reset_counter AT %QX."X20MM4456".ResetCounter03;
+	::SDCAxisCtr:axis_Z.counter AT %IW."X20MM4456".Counter03;
+	::SDCAxisCtr:axis_Z.endswitch_a_reached AT %IX."X20MM4456".StatusInput11;
+	::SDCAxisCtr:axis_Z.endswitch_b_reached AT %IX."X20MM4456".StatusInput12;
+	::SDCAxisCtr:axis_Y.pwm_value AT %QW."X20MM4456".PulseWidthCurrentPWM01;
+	::SDCAxisCtr:axis_Y.reset_error AT %QX."X20MM4456".ClearError01;
+	::SDCAxisCtr:axis_Y.reset_counter AT %QX."X20MM4456".ResetCounter01;
+	::SDCAxisCtr:axis_Y.counter AT %IW."X20MM4456".Counter01;
+	::SDCAxisCtr:axis_Y.endswitch_a_reached AT %IX."X20MM4456".StatusInput03;
+	::SDCAxisCtr:axis_Y.endswitch_b_reached AT %IX."X20MM4456".StatusInput04;
+END_VAR

@@ -1,0 +1,16 @@
+VAR
+	homing_active : BOOL;
+	axis_X : FB_Axis; (*Переменная оси*)
+	fb_regulator_X : FB_Regulator; (*Переменная регулятора*)
+	axis_Y : FB_Axis;
+	fb_regulator_Y : FB_Regulator;
+	axis_Z : FB_Axis;
+	fb_regulator_Z : FB_Regulator;
+	coil_powered : BOOL; (*Включение обмотки возбуждения*)
+	coil_pwm_value : INT; (*Время импулься ШИМ*)
+	pwm_period : UINT; (*Период ШИМ*)
+	neg_hand_btn : BOOL;
+	pos_hand_btn : BOOL;
+	axisSM : AxisSM;
+	ledSM : LedSM;
+END_VAR

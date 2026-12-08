@@ -1,0 +1,21 @@
+VAR
+	Axis_X : ACP10AXIS_typ;
+	Axis_Y : ACP10AXIS_typ;
+	Axis_Z : ACP10AXIS_typ;
+	Axis_X_ModuleOk : BOOL := FALSE;
+	Axis_Z_ModuleOk : BOOL := 0;
+	Axis_Y_ModuleOk : BOOL := 0;
+	Axis_Z_DiDoIf : SdcDiDoIf_typ := (0);
+	Axis_X_DiDoIf : SdcDiDoIf_typ := (0);
+	Axis_Y_DiDoIf : SdcDiDoIf_typ := (0);
+	Axis_Y_DrvIf : SdcDrvIf16_typ := (0);
+	Axis_X_DrvIf : SdcDrvIf16_typ := (0);
+	Axis_Z_DrvIf : SdcDrvIf16_typ := (0);
+	Axis_Z_EncIf : SdcEncIf16_typ;
+	Axis_X_EncIf : SdcEncIf16_typ;
+	Axis_Y_EncIf : SdcEncIf16_typ;
+	Axis_Y_HW : SdcHwCfg_typ := (0);
+	Axis_Z_HW : SdcHwCfg_typ := (0);
+	Axis_X_HW : SdcHwCfg_typ := (0);
+	CNCsys : ARNC0CNC_typ;
+END_VAR
